@@ -136,8 +136,6 @@ See the generated artefacts:
 [sample report (HTML)](sample-data/sample-report.html) ·
 [sample findings (JSON)](sample-data/sample-findings.json)
 
-> 📸 _Screenshot placeholder: run the tool against a lab domain and drop the
-> HTML report screenshot here as `docs/report-screenshot.png`._
 
 ## Remediation guidance (summary)
 
