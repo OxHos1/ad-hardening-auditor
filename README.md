@@ -137,6 +137,10 @@ See the generated artefacts:
 [sample findings (JSON)](sample-data/sample-findings.json)
 
 
+![Real audit run](screenshot.png)
+
+_Real lab run — 3 findings._
+
 ## Remediation guidance (summary)
 
 1. **Remove standing privilege.** Empty Enterprise/Schema Admins for daily
